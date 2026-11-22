@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import {
   Activity,
@@ -711,8 +712,10 @@ export function LandingV1() {
               </b>
             </div>
             <div className="flex gap-6 text-xs text-muted-foreground">
-              <a href="#faq">Termos de Uso</a>
-              <a href="#faq">Política de Privacidade</a>
+              <a href="#faq" className="hover:text-foreground">Termos de Uso</a>
+              <Link to="/privacidade" className="hover:text-foreground">
+                Política de Privacidade
+              </Link>
             </div>
           </div>
           <p className="max-w-3xl text-[11px] leading-relaxed text-muted-foreground">

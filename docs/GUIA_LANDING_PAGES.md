@@ -153,4 +153,23 @@ npm run dev
 
 # Gerar build de produção para validação
 npm run build
+
+# Gerar pacote pronto para Hostinger (subpasta /pv/tradingmindset/)
+npm run build:hostinger
 ```
+
+---
+
+## 🚀 6. Publicação e Deploy na Hostinger (WordPress / Subpasta)
+
+Se você hospeda o site na Hostinger em uma subpasta de um domínio WordPress (por exemplo, em `https://seusite.com.br/pv/tradingmindset/`):
+
+1. Execute:
+   ```bash
+   npm run build:hostinger
+   ```
+2. O comando gera o arquivo **`tradingmindset-hostinger.zip`** e a pasta `dist-hostinger/`.
+3. Acesse o **Gerenciador de Arquivos do hPanel** ou conecte via **FTP / FileZilla**.
+4. Navegue até a pasta `public_html/pv/tradingmindset/` (crie as pastas caso não existam).
+5. Envie e extraia o conteúdo do arquivo `tradingmindset-hostinger.zip` diretamente dentro de `/public_html/pv/tradingmindset/`.
+6. O pacote já inclui um `.htaccess` pré-configurado que isola as regras do WordPress da pasta pai, normaliza URLs `/v1/` e `/v2/` e garante o roteamento e cache adequados.

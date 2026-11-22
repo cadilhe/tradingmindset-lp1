@@ -297,6 +297,24 @@ function IndexPage() {
             </div>
           </div>
         </div>
+
+        {/* Footer */}
+        <footer className="mt-16 border-t border-border pt-8 text-center text-xs text-muted-foreground">
+          <div className="flex flex-wrap items-center justify-center gap-6">
+            <Link to="/v1" className="hover:text-foreground">
+              Versão 1 (Workstation)
+            </Link>
+            <Link to="/v2" className="hover:text-foreground">
+              Versão 2 (Cyberpunk)
+            </Link>
+            <Link to="/privacidade" className="text-cyan underline hover:text-cyan/80">
+              Política de Privacidade
+            </Link>
+          </div>
+          <p className="mt-4">
+            © 2026 Trading Mindset & Discipline Companion. Todos os direitos reservados.
+          </p>
+        </footer>
       </main>
     </div>
   );

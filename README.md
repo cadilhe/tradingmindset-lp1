@@ -43,6 +43,9 @@ npm run dev
 # Gerar build de produção
 npm run build
 
+# Gerar pacote pronto para Hostinger (subpasta /pv/tradingmindset/)
+npm run build:hostinger
+
 # Pré-visualizar build de produção
 npm run preview
 ```

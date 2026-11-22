@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { Activity } from "lucide-react";
 import {
   Accordion,
@@ -80,9 +81,9 @@ export function FaqFooter() {
               <a href="#faq" className="transition-colors hover:text-cyan">
                 Termos de Uso
               </a>
-              <a href="#faq" className="transition-colors hover:text-cyan">
+              <Link to="/privacidade" className="transition-colors hover:text-cyan">
                 Política de Privacidade
-              </a>
+              </Link>
             </div>
             <p className="mt-3 text-xs text-muted-foreground">
               Copyright © 2026 Trading Mindset. Todos os direitos reservados.
