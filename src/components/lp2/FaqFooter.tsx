@@ -11,7 +11,7 @@ import { Reveal, SectionTitle } from "./Reveal";
 const FAQ = [
   {
     q: "Como recebo meu acesso após a compra?",
-    a: "A liberação é imediata. Você recebe um e-mail de confirmação e entra no app (web ou celular) usando o mesmo e-mail da compra.",
+    a: "A liberação é imediata. Você recebe as instruções de acesso e pode utilizar o aplicativo mobile no seu smartphone e a plataforma web no seu computador.",
   },
   {
     q: "O que é a Biblioteca de Estratégias Operacionais?",
@@ -19,11 +19,11 @@ const FAQ = [
   },
   {
     q: "Funciona sem internet (modo offline)?",
-    a: "Sim. Os áudios e frequências podem ser baixados no celular e os protocolos funcionam 100% no modo avião.",
+    a: "Sim. O aplicativo mobile opera 100% offline-first no smartphone: áudios, frequências e protocolos funcionam perfeitamente no modo avião.",
   },
   {
     q: "Funciona no celular e no computador?",
-    a: "Sim. Você tem o aplicativo mobile (Android/iOS) e o Web Companion para usar ao lado do gráfico no PC, com sincronização em nuvem.",
+    a: "Sim, com separação total entre o app mobile e o app web. O aplicativo mobile opera de forma 100% independente e offline no smartphone (com áudios, S.O.S Anti-Tilt e Tarot no bolso, sem depender de internet nem expor seus dados). A versão web foi construída exclusivamente para o computador, ideal para acompanhar seu operacional na tela ao lado do Profit ou TradingView.",
   },
   {
     q: "Serve para quem opera ações, cripto ou forex?",

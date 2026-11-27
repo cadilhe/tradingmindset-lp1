@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LandingV2 } from "@/components/lp2/LandingV2";
 
-const TITLE = "Trading Mindset PRO (V2) — Blindagem mental e disciplina para traders";
+const TITLE = "Trading Mindset PRO (V2) — Você não perde pro gráfico, perde pra sua mente";
 const DESCRIPTION =
-  "O copiloto de alta performance que elimina o revenge trading: Tarot Trader, ondas binaurais, S.O.S anti-tilt e Score de Disciplina diário.";
+  "Você não perde pro gráfico. Você perde para a sua própria mente. Tarot Trader, frequências binaurais, S.O.S Anti-Tilt e 20 estratégias operacionais.";
 
 export const Route = createFileRoute("/v2")({
   head: () => ({

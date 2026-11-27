@@ -60,9 +60,9 @@ const PILLARS = [
   {
     icon: Laptop,
     tone: "text-foreground border-border bg-card",
-    title: "Companion Multiplataforma",
-    sub: "PC + Celular",
-    text: "Use no smartphone (Android/iOS) ou no navegador, ao lado do gráfico do Profit ou TradingView.",
+    title: "Web e Mobile Dedicados",
+    sub: "Separação Total de Ambientes",
+    text: "Aplicativos totalmente independentes: App Mobile 100% offline para levar no bolso com total privacidade, e App Web exclusivo para sua estação de trading no PC.",
   },
 ];
 

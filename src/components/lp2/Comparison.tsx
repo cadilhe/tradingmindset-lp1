@@ -28,9 +28,9 @@ const ROWS = [
     pro: "Score de Disciplina diário e histórico de 90 dias",
   },
   {
-    topic: "Acesso offline no modo avião",
-    amateur: "Depende de internet e de sala de sinais",
-    pro: "Áudios baixados e protocolos 100% offline",
+    topic: "Ambiente e conectividade",
+    amateur: "Depende de internet constante e expõe dados sensíveis",
+    pro: "App mobile 100% offline no celular e plataforma web dedicada no PC",
   },
 ];
 

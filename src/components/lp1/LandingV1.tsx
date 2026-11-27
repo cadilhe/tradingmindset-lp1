@@ -78,9 +78,9 @@ const pillars = [
   },
   {
     icon: Laptop,
-    title: "Web + Mobile",
-    eyebrow: "SEMPRE AO SEU LADO",
-    text: "No celular ou navegador, ao lado do Profit e TradingView — até em modo avião.",
+    title: "Web e Mobile Independentes",
+    eyebrow: "DOIS AMBIENTES DEDICADOS",
+    text: "Separação total: app mobile 100% offline para blindagem no bolso e plataforma web dedicada para a sua tela de operações ao lado do Profit e TradingView.",
   },
 ];
 
@@ -99,7 +99,7 @@ const faqs = [
   ],
   [
     "Funciona no celular e no computador?",
-    "Sim. Você usa o aplicativo mobile e o Web Companion com seus dados sincronizados.",
+    "Sim, com separação total entre o app mobile e a plataforma web. O aplicativo mobile foi desenvolvido 100% offline-first para o seu smartphone, operando sem internet e garantindo privacidade absoluta dos seus registros emocionais. Já a plataforma web é um ambiente dedicado para o navegador da sua workstation, otimizado para ficar aberto ao lado do ProfitChart ou TradingView.",
   ],
   [
     "Serve para Ações, Cripto ou Forex?",
@@ -432,15 +432,17 @@ export function LandingV1() {
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-20 lg:grid-cols-[1fr_.95fr] lg:px-8 lg:pt-28">
           <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} className="max-w-3xl">
             <div className="eyebrow inline-flex items-center gap-2">
-              <Shield className="size-4" /> Blindagem mental & disciplina operacional
+              <span className="size-2 rounded-full bg-profit animate-pulse" />
+              Blindagem Psicológica no Day Trade
             </div>
             <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.04] sm:text-5xl lg:text-6xl">
-              Você já domina o gráfico.{" "}
-              <span className="text-primary">Agora domine o que acontece entre as suas duas orelhas.</span>
+              Você não perde pro gráfico.{" "}
+              <span className="text-primary">Você perde para a sua própria mente.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              O copiloto de alta performance que elimina o <em>revenge trading</em>, blinda sua mente
-              antes da abertura e impede que 20 minutos de descontrole destruam semanas de lucro.
+              O copiloto comportamental definitivo para traders. Identifique armadilhas emocionais
+              antes do pregão, acione o S.O.S Anti-Tilt imediatamente após um stop e conquiste a
+              blindagem dos 10% que sobrevivem e lucram com consistência no mercado.
             </p>
             <div className="mt-8">
               <a
@@ -453,7 +455,7 @@ export function LandingV1() {
               </a>
             </div>
             <p className="mt-3 text-xs text-muted-foreground">
-              Liberação imediata • Garantia de 7 dias • Web + Mobile
+              Liberação imediata • Garantia de 7 dias • Ambientes Web & Mobile Dedicados
             </p>
             <div className="mt-8 grid grid-cols-2 gap-3 text-[11px] text-muted-foreground sm:grid-cols-4">
               {["+20 áudios neurais", "20 estratégias com checklist", "Tarot diário", "S.O.S Anti-Tilt"].map((x) => (
@@ -619,36 +621,35 @@ export function LandingV1() {
 
       <section id="planos" className="section-shell py-20 sm:py-24">
         <div className="pricing mx-auto max-w-3xl">
-          <div className="pricing-badge">MAIS ESCOLHIDO</div>
+          <div className="pricing-badge">LOTE FUNDADOR</div>
           <div className="p-6 sm:p-10">
             <div className="text-center">
-              <span className="eyebrow text-urgency">Acesso completo</span>
+              <span className="eyebrow text-urgency">Transparência & Acesso PRO</span>
               <h2 className="mt-4 font-display text-3xl font-extrabold sm:text-4xl">
                 PLANO TRADER PRO
               </h2>
-              <p className="mt-5 text-sm text-muted-foreground">
-                De <s>R$ 297,00</s> por apenas
-              </p>
-              <div className="mt-2">
-                <span className="text-lg text-muted-foreground">12x de </span>
-                <strong className="font-display text-5xl font-extrabold text-urgency sm:text-6xl">
-                  R$ 14,76
-                </strong>
+              <div className="mt-5">
+                <span className="block font-display text-3xl font-extrabold text-urgency sm:text-4xl">
+                  Planos Mensal, Anual e Vitalício
+                </span>
+                <p className="mt-2 text-sm font-semibold text-foreground/90">
+                  Consulte as condições promocionais no aplicativo e na plataforma
+                </p>
               </div>
-              <p className="mt-2 text-sm">ou R$ 147,00 à vista</p>
               <p className="mx-auto mt-5 max-w-lg rounded-md bg-urgency/10 px-4 py-3 text-xs text-urgency">
-                Menos de R$ 0,40 por dia — menos que um único stop descontrolado.
+                Disponível para início imediato com garantia blindada de 7 dias. Desbloqueio seguro e integrado via Google Play e Plataforma Web.
               </p>
             </div>
             <div className="mx-auto my-8 h-px max-w-xl bg-border" />
             <ul className="mx-auto grid max-w-xl gap-4 text-sm">
               {[
-                "Catálogo completo com +20 áudios e frequências",
+                "Catálogo completo com +20 áudios e frequências binaurais",
                 "Biblioteca completa: 20 estratégias com checklists interativos",
-                "Download offline no celular",
-                "Tarot Trader com histórico completo de 90 dias",
-                "Sincronização em nuvem: Mobile + Web",
-                "Todas as novas cartas e atualizações futuras",
+                "App Mobile 100% Offline (Zero internet no pregão, dados privados)",
+                "Plataforma Web dedicada para workstation (ProfitChart e TradingView)",
+                "Tarot Trader com arcanos comportamentais e diagnóstico de viés",
+                "Botão S.O.S Anti-Tilt com protocolo guiado de respiração 4-7-8",
+                "Acesso a todas as novas cartas e atualizações futuras",
               ].map((x) => (
                 <li key={x} className="flex items-center gap-3">
                   <span className="grid size-6 shrink-0 place-items-center rounded-full bg-profit/10 text-profit">
@@ -664,10 +665,10 @@ export function LandingV1() {
               rel="noopener noreferrer"
               className="mt-9 flex min-h-14 w-full items-center justify-center gap-2 rounded-md bg-urgency px-7 text-base font-bold text-urgency-foreground shadow-gold transition-all duration-200 hover:-translate-y-0.5 hover:bg-urgency/90 active:scale-[0.98]"
             >
-              Quero garantir minha vaga com desconto <ArrowRight className="size-5" />
+              Quero desbloquear meu acesso PRO agora <ArrowRight className="size-5" />
             </a>
             <p className="mt-4 text-center text-[11px] text-muted-foreground">
-              Compra segura • Acesso imediato • 7 dias de garantia
+              Desbloqueio seguro • Acesso imediato • 7 dias de garantia incondicional
             </p>
           </div>
         </div>

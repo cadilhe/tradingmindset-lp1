@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LandingV1 } from "@/components/lp1/LandingV1";
 
-const TITLE = "Trading Mindset PRO (V1) — Disciplina para Traders";
+const TITLE = "Trading Mindset PRO (V1) — Você não perde pro gráfico, perde pra sua mente";
 const DESCRIPTION =
-  "Blindagem mental, controle de FOMO e consistência operacional para traders de alta performance.";
+  "Você não perde pro gráfico. Você perde para a sua própria mente. Copiloto comportamental e blindagem psicológica para traders.";
 
 export const Route = createFileRoute("/v1")({
   head: () => ({

@@ -22,18 +22,18 @@ export function Hero() {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         >
           <span className="inline-flex items-center gap-2 rounded-full border border-cyan/40 bg-cyan/10 px-3.5 py-1.5 text-[0.68rem] font-bold uppercase tracking-[0.14em] text-cyan shadow-glow-cyan sm:text-xs">
-            <ShieldCheck className="size-3.5" /> Blindagem mental & disciplina operacional
+            <span className="size-2 rounded-full bg-emerald animate-pulse" /> Blindagem Psicológica no Day Trade
           </span>
 
           <h1 className="mt-6 text-[2.1rem] font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[3.4rem]">
-            Você já domina o gráfico. O que falta é dominar{" "}
-            <span className="text-gradient-accent">o que acontece entre as suas duas orelhas.</span>
+            Você não perde pro gráfico.{" "}
+            <span className="text-gradient-accent">Você perde para a sua própria mente.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            O copiloto de alta performance que elimina o <em>revenge trading</em>, blinda sua mente
-            antes da abertura e impede que 20 minutos de descontrole destruam semanas de lucro
-            consistente.
+            O copiloto de alta performance e blindagem comportamental para traders. Identifique
+            armadilhas emocionais antes da abertura, acione o S.O.S Anti-Tilt após o stop e
+            conquiste a disciplina inegociável dos operadores consistentes.
           </p>
 
           <div className="mt-8 max-w-xl">
@@ -46,7 +46,7 @@ export function Hero() {
               <Zap className="size-5" /> Quero desbloquear meu acesso Trader PRO agora
             </a>
             <p className="mt-3 text-center text-xs text-muted-foreground">
-              ⚡ Liberação imediata • Garantia blindada de 7 dias • Acesso Web + Mobile
+              ⚡ Liberação imediata • Garantia blindada de 7 dias • Ambientes Web & Mobile Dedicados
             </p>
           </div>
 

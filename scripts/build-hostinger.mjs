@@ -44,6 +44,25 @@ async function run() {
   if (fs.existsSync(publicDir)) {
     fs.cpSync(publicDir, OUT_DIR, { recursive: true });
     console.log("✓ Assets copiados com sucesso.");
+
+    // 1.1 Corrigir reset de basepath do TanStack Start no bundle JS do cliente
+    const assetsDir = path.join(OUT_DIR, "assets");
+    if (fs.existsSync(assetsDir)) {
+      for (const file of fs.readdirSync(assetsDir)) {
+        if (file.endsWith(".js")) {
+          const filePath = path.join(assetsDir, file);
+          let content = fs.readFileSync(filePath, "utf8");
+          if (content.includes("basepath:``")) {
+            content = content.replaceAll(
+              "basepath:``",
+              'basepath:typeof window<"u"&&window.location.pathname.startsWith("/pv/tradingmindset")?"/pv/tradingmindset":""'
+            );
+            fs.writeFileSync(filePath, content, "utf8");
+            console.log(`✓ Basepath patch aplicado com sucesso em: ${file}`);
+          }
+        }
+      }
+    }
   } else {
     throw new Error("Pasta .output/public não encontrada. Execute 'npm run build' primeiro.");
   }
